@@ -1,0 +1,46 @@
+@font-face {
+    font-family: gCrimesOfGrindelwald, sans-serif;
+    src: url(../sephora/fonts/CrimesOfGrindelwald-r92K.ttf);}
+
+body {
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-size: 1rem;}    
+
+
+h1{background-color: lightpink;}
+h2{font-family:"gCrimesOfGrindelwald", fantasy;color: palevioletred;}
+
+
+ul {
+    margin-bottom: 30px;
+    text-align: left;
+    list-style-image: url(bilder/lippenstift-grafik.gif);
+    font-size: 1,17rem;}
+
+
+.marke {margin-bottom: 40px;}
+.Erlebnis {margin-top:50px;}
+
+
+li:hover{
+    background-color: black;
+    color: white;}
+
+
+.weinachtstext {display: inline-block;}
+        
+.hero {
+    height: auto;
+    width: 100%;}
+
+
+.bgbild{
+    background-image: url(bilder/schwarz.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding:2rem;
+    color: white;
+    text-align: left;
+    line-height: 40px;}
